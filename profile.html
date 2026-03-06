@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Chance</title>
+    <link rel="stylesheet" href="main.css">
+
+</head>
+
+<body>
+    <header>
+        <h1><a href="new chance.html"> New<br>Chance</a></h1>
+        <div class="right">
+            <div class="profile">
+                <a href="profile.html">Профиль</a>
+            </div>
+            <div class="chat">
+                <a href="https://t.me/+unacQ_EIdZFkYWYy"><img src="images/chat.png"></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="information">
+        <h1>Личная информация</h1>
+
+        <div class="user">
+            <div class="user-data">
+                <span>Логин:</span>
+                <span class="value">user</span>
+            </div>
+            <div class="user-data">
+                <span>Email:</span>
+                <span class="value">user@gmail.com</span>
+            </div>
+        </div>
+
+        <div class="moneybtn">
+            <a href="vivod.html" class="btn">История выводов/пополнений</a>
+            <button class="btn">Пополнение/вывод</button>
+            <button class="btn">Реферальная система</button>
+            <button class="btn">Выход из аккаунта</button>
+            <button onclick="promomenu()" class="btn">Ввести промокод</button>
+            <div id="promokod" class="hidden">
+                <input type="text" id="promo" name="promo" placeholder="Промокод"><br><br>
+                <button class="btn" onclick="promo()">Отправить</button>
+                <span id="result"></span>
+            </div>
+        </div>
+    </div>
+
+    <aside class="stat">
+        <h1>Личная статистика</h1>
+        <div class="stat-items">
+            <div class="stat-item">
+                <h2 class="max-win">Лучший выигрыш <br><br><span id="max-win">0</span> рублей</h2>
+            </div>
+            <div class="stat-item">
+                <h2 class="friend">Приведено друзей <br><br><span id="friend">0</span> приглашено</h2>
+            </div>
+            <div class="stat-item">
+                <h2 class="max-x">Максимальный X <br><br><span id="max-x">0</span>x</h2>
+            </div>
+            <div class="stat-item">
+                <h2 class="all-win">Всего выиграно <br><br><span id="max-x">0</span> рублей</h2>
+            </div>
+        </div>
+    </aside>
+    <footer>
+        <span id="nadpis">
+            <h3>Онлайн казино New chance<br><br>2025-2026</h3>
+        </span>
+        <div class="socseti">
+            <h3>Наши Социальные сети</h3>
+            <a href="https://t.me/+unacQ_EIdZFkYWYy"><img src="images/telegram.png"></a>
+            <a href="https://vk.com/newchancecom"><img src="images/vk.png"></a>
+            <a href="https://www.youtube.com/@NewChanceGame"><img src="images/youtube.png"></a>
+        </div>
+        <div>
+            <h3>Связаться с нами</h3>
+            <p>Newchance@gmail.com</p>
+        </div>
+    </footer>
+</body>
+<script src="profile.js"></script>
+
+</html>
